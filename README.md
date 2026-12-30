@@ -1,27 +1,113 @@
-# 💫 About Me:
-## 👋 Hi, I'm Ferdinan<br>Full-stack developer by passion, tinkerer by nature.<br><br>- 🌐 Love exploring web technologies  <br>- 🔌 Arduino enthusiast  <br>- 🗄️ MySQL enjoyer  <br>- 🪄 Can do magic tricks, but still can't code real spells  <br><br>Always learning, always experimenting.
+# 👋 Hey, I'm Ferdinan Hardinata
 
+### Full-Stack Developer · Technology Enthusiast · Creative Problem Solver
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ferdinan.hardinata) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@proabalabal) 
+I build things for the web, explore emerging technologies, and turn ideas into practical solutions.
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=for-the-badge&logo=framework7&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-%238F0000.svg?style=for-the-badge&logo=node-red&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kruakz&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kruakz&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+I'm passionate about software development, system architecture, automation, and experimenting with technology — from backend engineering to hardware projects.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kruakz&theme=default&no-frame=true&no-bg=true&margin-w=4)
+- 💻 Building modern web applications and digital solutions
+- 🌐 Exploring web technologies and software architecture
+- 🔌 Experimenting with Arduino, IoT, and hardware projects
+- 🗄️ Working with databases, APIs, and system integrations
+- 🤖 Exploring AI, automation, and machine learning
+- 🪄 Can do magic tricks, but still can't code real spells.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=kruakz&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Always learning. Always building. Always experimenting.**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=kruakz&icon=7&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/ferdinan.hardinata](https://linkedin.com/in/ferdinan.hardinata)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://tiktok.com/@proabalabal](https://tiktok.com/@proabalabal)">
+&#x20;   \<img src="[https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge\&logo=tiktok\&logoColor=white)" alt="TikTok"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/kruakz](https://github.com/kruakz)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+\</p>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+Technologies and tools I have explored and worked with across different projects.
+
+### 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,cs,js,java,html,python](https://skillicons.dev/icons?i=php,cs,js,java,html,python)" />
+\</p>
+
+### 🚀 Frameworks & Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,dotnet,angular,flutter,nextjs,nodejs,express,fastapi,tailwind,threejs](https://skillicons.dev/icons?i=laravel,dotnet,angular,flutter,nextjs,nodejs,express,fastapi,tailwind,threejs)" />
+\</p>
+
+### 🗄️ Database & Infrastructure
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,redis,docker,nginx,aws](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,redis,docker,nginx,aws)" />
+\</p>
+
+### 🤖 AI, Data & Machine Learning
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)" />
+\</p>
+
+### ⚙️ DevOps, Tools & Hardware
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,arduino,npm,webpack,figma](https://skillicons.dev/icons?i=git,github,gitlab,arduino,npm,webpack,figma)" />
+\</p>
+
+**Other tools & technologies:** RabbitMQ, JWT, Node-RED, Apache, MariaDB, Anaconda, Framework7, Pandas, NumPy, MLflow, Keras, Canva, SketchUp, GitLab CI/CD.
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kruakz&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=kruakz\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://nirzak-streak-stats.vercel.app/?user=kruakz&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=kruakz\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=kruakz&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=kruakz\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" alt="GitHub Trophies"/>
+\</p>
+
+---
+
+## 💡 Developer Inspiration
+
+\<p align="center">
+&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" alt="Random Dev Quote"/>
+\</p>
+
+---
+
+## 🚀 Let's Build Something!
+
+I enjoy learning new things, solving interesting problems, and collaborating on projects that make a difference.
+
+Whether it's a web application, an automation system, an AI-powered solution, or a random experiment — I'm always up for building something interesting.
+
+**Thanks for stopping by!**
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=kruakz&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=kruakz\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/> \</p>
+
+\<p align="center">   \<i>"The best way to learn is to build something."\</i> \</p>
