@@ -2,7 +2,7 @@
 <table>
   <tr>
     <td align="left" width="75%">
-      <img src="https://img.shields.io/badge/FERDINAN.DEV-0D1117?style=for-the-badge&logoColor=58A6FF&labelColor=0D1117" alt="FERDINAN.DEV" />
+      <img src="https://img.shields.io/badge/UJUNG.MY.ID-0D1117?style=for-the-badge&logoColor=58A6FF&labelColor=0D1117" alt="UJUNG.MY.ID" />
     </td>
     <td align="right" width="25%">
       <img src="https://img.shields.io/badge/PORTFOLIO%20%2F%202026-0D1117?style=for-the-badge&labelColor=0D1117" alt="PORTFOLIO / 2026" />
