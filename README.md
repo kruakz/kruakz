@@ -1,113 +1,155 @@
-# 👋 Hey, I'm Ferdinan Hardinata
+<!-- ================= HERO ================= -->
 
-### Full-Stack Developer · Technology Enthusiast · Creative Problem Solver
+<div align="center">
 
-I build things for the web, explore emerging technologies, and turn ideas into practical solutions.
+# 👋 Hey, I'm Ferdinan
 
-I'm passionate about software development, system architecture, automation, and experimenting with technology — from backend engineering to hardware projects.
+### `Full-Stack Developer` · `Tech Enthusiast` · `Problem Solver`
 
-- 💻 Building modern web applications and digital solutions
-- 🌐 Exploring web technologies and software architecture
-- 🔌 Experimenting with Arduino, IoT, and hardware projects
-- 🗄️ Working with databases, APIs, and system integrations
+Building digital experiences, exploring technologies, and turning ideas into reality.
+
+<br/>
+
+<a href="https://linkedin.com/in/ferdinan.hardinata">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://tiktok.com/@proabalabal">
+  <img src="https://img.shields.io/badge/TikTok-161B22?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+<a href="https://github.com/kruakz">
+  <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:161B22,100:0D1117&height=2&section=header" width="100%"/>
+
+</div>
+
+<!-- ================= ABOUT ================= -->
+
+## `$ whoami`
+
+```yaml
+name: Ferdinan Hardinata
+role: Full-Stack Developer
+interests:
+  - Web Development
+  - Software Architecture
+  - Artificial Intelligence
+  - Automation & IoT
+  - Database Engineering
+mindset: Always learning, always building.
+```
+
+I'm passionate about building modern applications and exploring how technology can solve real-world problems.
+
+From backend architecture to frontend experiences, from databases to hardware experiments — I enjoy understanding how things work and making them better.
+
+- 💻 Building web applications and digital solutions
+- 🌐 Exploring modern web technologies
+- 🔌 Arduino and IoT enthusiast
+- 🗄️ MySQL and database enthusiast
 - 🤖 Exploring AI, automation, and machine learning
 - 🪄 Can do magic tricks, but still can't code real spells.
 
-**Always learning. Always building. Always experimenting.**
+> "Always learning. Always building. Always experimenting."
 
 ---
 
-## 🌐 Connect With Me
+## `$ tech_stack`
 
-\<p align="left">
-&#x20; \<a href="[https://linkedin.com/in/ferdinan.hardinata](https://linkedin.com/in/ferdinan.hardinata)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="[https://tiktok.com/@proabalabal](https://tiktok.com/@proabalabal)">
-&#x20;   \<img src="[https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge\&logo=tiktok\&logoColor=white)" alt="TikTok"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/kruakz](https://github.com/kruakz)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-\</p>
+<div align="center">
 
----
+### Languages
 
-## 🛠️ Tech Stack & Tools
+<img src="https://skillicons.dev/icons?i=php,cs,js,java,html,python&theme=dark" />
 
-Technologies and tools I have explored and worked with across different projects.
+### Frameworks & Development
 
-### 💻 Programming Languages
+<img src="https://skillicons.dev/icons?i=laravel,dotnet,angular,flutter,nextjs,nodejs,express,fastapi,tailwind,threejs&theme=dark" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,cs,js,java,html,python](https://skillicons.dev/icons?i=php,cs,js,java,html,python)" />
-\</p>
+### Database & Infrastructure
 
-### 🚀 Frameworks & Development
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase,docker,nginx,aws&theme=dark" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=laravel,dotnet,angular,flutter,nextjs,nodejs,express,fastapi,tailwind,threejs](https://skillicons.dev/icons?i=laravel,dotnet,angular,flutter,nextjs,nodejs,express,fastapi,tailwind,threejs)" />
-\</p>
+### AI & Data Science
 
-### 🗄️ Database & Infrastructure
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,redis,docker,nginx,aws](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,supabase,redis,docker,nginx,aws)" />
-\</p>
+### Tools & Hardware
 
-### 🤖 AI, Data & Machine Learning
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,arduino,npm,webpack,figma&theme=dark" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)" />
-\</p>
+</div>
 
-### ⚙️ DevOps, Tools & Hardware
+<details>
+<summary><b>More technologies I've worked with</b></summary>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,gitlab,arduino,npm,webpack,figma](https://skillicons.dev/icons?i=git,github,gitlab,arduino,npm,webpack,figma)" />
-\</p>
+- **Backend & Messaging:** RabbitMQ, JWT, Node-RED, Apache, Framework7
+- **Database:** MariaDB, MySQL, PostgreSQL, SQLite
+- **Data & ML:** Anaconda, Pandas, NumPy, MLflow, Keras
+- **Design:** Canva, Figma, SketchUp
+- **Infrastructure:** GitLab CI/CD, Nginx, AWS
 
-**Other tools & technologies:** RabbitMQ, JWT, Node-RED, Apache, MariaDB, Anaconda, Framework7, Pandas, NumPy, MLflow, Keras, Canva, SketchUp, GitLab CI/CD.
+</details>
 
 ---
 
-## 📊 GitHub Analytics
+## `$ github_stats`
 
-\<p align="center">
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kruakz&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=kruakz\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
-&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages"/>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="70%" src="[https://nirzak-streak-stats.vercel.app/?user=kruakz&theme=github-dark-blue&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=kruakz\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak"/>
-\</p>
+<a href="https://github.com/kruakz">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kruakz&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
+</a>
 
----
+<a href="https://github.com/kruakz">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruakz&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+</a>
 
-## 🏆 GitHub Achievements
+<br/>
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=kruakz&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6](https://github-profile-trophy.vercel.app/?username=kruakz\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=6)" alt="GitHub Trophies"/>
-\</p>
+<img width="70%" src="https://nirzak-streak-stats.vercel.app/?user=kruakz&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
 
----
-
-## 💡 Developer Inspiration
-
-\<p align="center">
-&#x20; \<img src="[https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight](https://quotes-github-readme.vercel.app/api?type=horizontal\&theme=tokyonight)" alt="Random Dev Quote"/>
-\</p>
+</div>
 
 ---
 
-## 🚀 Let's Build Something!
+## `$ achievements`
 
-I enjoy learning new things, solving interesting problems, and collaborating on projects that make a difference.
+<div align="center">
 
-Whether it's a web application, an automation system, an AI-powered solution, or a random experiment — I'm always up for building something interesting.
+<img src="https://github-profile-trophy.vercel.app/?username=kruakz&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" />
 
-**Thanks for stopping by!**
+</div>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=kruakz&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=kruakz\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/> \</p>
+---
 
-\<p align="center">   \<i>"The best way to learn is to build something."\</i> \</p>
+## `$ random_dev_quote`
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+
+</div>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### `while(alive) { learn(); build(); repeat(); }`
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=kruakz&label=PROFILE+VIEWS&color=1f6feb&style=flat-square" />
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+<sub>Made with curiosity, coffee, and lots of code. ☕</sub>
+
+</div>
